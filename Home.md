@@ -11,4 +11,4 @@
 4. Yerson Nieto (yn94237n)
 5. Keerthana Potluri (kp08886n)
 # Presentations
-[Presentation 1](https://drive.google.com/drive/u/1/folders/1nwVVDDl-o5zv_j-Jlww5an4d2piko8HW)
+[Presentation 1](https://drive.google.com/file/d/1MRYwWXskXHjAp7X9uCOdiJlb9w3p_wTQ/view?usp=sharing)
