@@ -3,6 +3,8 @@
 ## CS 691 Project 
 ## Guided By: Prof. Henry T. Wong
 ## Team 6
+<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg" width="432" height="576" />
+
 ![Shashank Jadhav](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg)
 ![Varsha Sri Tigala](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg)
 ![Chandana Gunda](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Chandana%20Gunda.JPG)
