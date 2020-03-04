@@ -4,7 +4,7 @@
 ## Guided By: Prof. Henry T. Wong
 ## Team 6
 ![Shashank Jadhav](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg)
-![Varsha Sri Tigala](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg =250x250)
+![Varsha Sri Tigala](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg)
 ### Team Member
 1. Shashank Jadhav (sj84593n)
 2. Varsha Sri Teegala (vt64556n)
