@@ -8,7 +8,7 @@
 <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Chandana%20Gunda.JPG" width="432" height="576" />
 </div>
 
-### Team Member
+### Team Members
 1. Shashank Jadhav (sj84593n)
 2. Varsha Sri Teegala (vt64556n)
 3. Chandana Gunda (cg47233n)
