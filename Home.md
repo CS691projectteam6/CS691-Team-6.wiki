@@ -3,7 +3,7 @@
 ## CS 691 Project 
 ## Guided By: Prof. Henry T. Wong
 ## Team 6
-
+![Shashank Jadhav](https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg) 
 ### Team Member
 1. Shashank Jadhav (sj84593n)
 2. Varsha Sri Teegala (vt64556n)
