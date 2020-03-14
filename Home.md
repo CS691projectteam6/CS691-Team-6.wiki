@@ -5,8 +5,10 @@
 ## Team 6
 
 <div>
+
 <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="432" height="576" /> <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg" width="432" height="576" />
 <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Chandana%20Gunda.JPG" width="432" height="576" />
+<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="432" height="576" />
 </div>
 
 ### Team Members
