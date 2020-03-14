@@ -8,7 +8,7 @@
 
 <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="432" height="576" /> <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg" width="432" height="576" />
 <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Chandana%20Gunda.JPG" width="432" height="576" />
-<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/master/IMG-1608.PNG"  width="432" height="576" />
+<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/master/IMG-1608.PNG"  width="232" height="300" />
 </div>
 
 ### Team Members
