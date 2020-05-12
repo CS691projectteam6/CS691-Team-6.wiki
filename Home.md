@@ -31,6 +31,6 @@
 # Acceptance Criteria
 [User stories Acceptance Criteria](https://drive.google.com/file/d/1J-jHr-vGrs3F5g0UxBBoDW76kRQy6xfY/view?usp=sharing)
 # Test Cases
-[Test Cases](https://drive.google.com/file/d/1bXdUZrIFE6CTSJMCAcsA42RoPNqLvO1S/view?usp=sharing)
+[Test Cases](https://drive.google.com/open?id=1_4Pq4GjVpCtqegrSvz0Y5Yj5fMfOTW_o)
 # Technical Research Paper
 [Technical Research Paper](https://drive.google.com/open?id=1JRvKAITbYw5VNmehLFjclNEkdw64PzDh)
