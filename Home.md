@@ -7,11 +7,11 @@
 ## 2019-2020
 <div>
 
-<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="332" height="376" /> 
-<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/CS691projectteam6-User-Interface/Yerson%20Picture.jpg" width="332" height="376" />
-<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg" width="332" height="376" />
-<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Chandana%20Gunda.JPG" width="332" height="376" />
-<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/master/IMG-1608.PNG"  width="332" height="376" />
+[Shashank]<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="332" height="376" /> 
+[Yerson]<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/CS691projectteam6-User-Interface/Yerson%20Picture.jpg" width="332" height="376" />
+[Varsha]<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg" width="332" height="376" />
+[Chandana]<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Chandana%20Gunda.JPG" width="332" height="376" />
+[Keerthana]<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/master/IMG-1608.PNG"  width="332" height="376" />
 </div>
 
 ### Team Members
