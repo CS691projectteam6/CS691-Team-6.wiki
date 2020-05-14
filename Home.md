@@ -21,6 +21,16 @@
 5. Keerthana Potluri (kp08886n@pace.edu):Database Administrator
 ## "Warematic" Application Description
 ### A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
+## MVP Goals
+### Our MVP goals include
+* New Customer Sign-up
+*Customer and Employee Log-in
+*Customer Profile Creation
+*Dashboard displaying: Information and Icons to navigate to services, warehouse and contact information
+*Services displaying: Information on new pickup order, new delivery order, my order, track order, view reports,process orders, notifications
+*Customer able to: create pickup order, create delivery order, view orders, track orders
+*Clerk able to: view notifications, process orders, view assigned pickup and delivery orders
+*Manager able to: assign orders to clerk, process orders, view and generate reports for audit.
 
 ## Project Idea Proposal
 [Project Idea](https://drive.google.com/file/d/1EyYAMhuCyvckpW3w5mJLUZmS7kxjOTCU/view?usp=sharing)
