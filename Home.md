@@ -32,7 +32,7 @@ A warehouse management system involves controlling and organizing the warehouse 
 * Dashboard displaying: Information and Icons to navigate to services, warehouse.
 * Services displaying: Information on new pickup order, new delivery order, my order, track order,process orders, notifications
 * Customer is able to: create pickup order, create delivery order, view orders, track orders, view the list of goods available in the warehouse
-* Clerk able to: view notifications, process orders, view assigned pickup and delivery orders
+* Clerk is able to: view notifications, process orders, view assigned pickup and delivery orders
 
 ## Project Documents
 [Project Idea](https://drive.google.com/file/d/1EyYAMhuCyvckpW3w5mJLUZmS7kxjOTCU/view?usp=sharing)
