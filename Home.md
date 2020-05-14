@@ -19,15 +19,17 @@
 3. Chandana Gunda (cg47233n)
 4. Yerson Nieto (yn94237n)
 5. Keerthana Potluri (kp08886n)
+## Application Description
+# A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
 
 ## Project Idea Proposal
 [Project Idea](https://drive.google.com/file/d/1EyYAMhuCyvckpW3w5mJLUZmS7kxjOTCU/view?usp=sharing)
 # Presentations
-[Presentation 1](https://drive.google.com/file/d/1MRYwWXskXHjAp7X9uCOdiJlb9w3p_wTQ/view?usp=sharing)
+[Sprint 1 Presentation](https://drive.google.com/file/d/1MRYwWXskXHjAp7X9uCOdiJlb9w3p_wTQ/view?usp=sharing)
 
-[Presentation 2](https://drive.google.com/file/d/10sD34ZRul4ab9hHP79zs2d5-nYR0e8Kd/view?usp=sharing)
+[Sprint 2 Presentation](https://drive.google.com/file/d/10sD34ZRul4ab9hHP79zs2d5-nYR0e8Kd/view?usp=sharing)
 
-[Presentation 4](https://drive.google.com/open?id=1ee3DoLPUtYSCPKwOAb_eF6CeG-gnBJdz)
+[Sprint 4 Presentation](https://drive.google.com/open?id=1ee3DoLPUtYSCPKwOAb_eF6CeG-gnBJdz)
 # Project Video Demo
 [Product Demonstration Video](https://drive.google.com/open?id=1y_pS1IDeqyYG-NHJyKxeM2K5Hbr_uG-R)
 # Product Timeline
