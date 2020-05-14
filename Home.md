@@ -4,7 +4,7 @@
 ## Seidenberg School of CSIS
 ## Guided By: Prof. Henry T. Wong
 ## Team 6
-## 2019-2020
+## 2020
 <div>
 
 [Shashank]<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="166" height="188" /> 
