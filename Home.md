@@ -20,7 +20,9 @@
 4. Yerson Nieto (yn94237n@pace.edu):Front-end Developer
 5. Keerthana Potluri (kp08886n@pace.edu):Database Administrator
 ## "Warematic" Application Description
-### A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
+### 
+A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
+
 ## MVP Goals
 ### Our MVP goals include
 * New Customer Sign-up
