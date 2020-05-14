@@ -1,9 +1,10 @@
-
+## CS 691 Project
 # Optimization of Warehouse Process Management
-## CS 691 Project 
+## Pace University,NYC
+## Seidenberg School of CSIS
 ## Guided By: Prof. Henry T. Wong
 ## Team 6
-
+## 2019-2020
 <div>
 
 <img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="332" height="376" /> 
