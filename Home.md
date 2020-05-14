@@ -15,11 +15,11 @@
 </div>
 
 ### Team Members
-1. Shashank Jadhav (sj84593n@pace.edu):Back-end Developer
-2. Varsha Sri Teegala (vt64556n@pace.edu):Back-end Developer
-3. Chandana Gunda (cg47233n@pace.edu):Project Manager
-4. Yerson Nieto (yn94237n@pace.edu):Front-end Developer
-5. Keerthana Potluri (kp08886n@pace.edu):Database Administrator
+1. Shashank Jadhav (sj84593n@pace.edu)
+2. Varsha Sri Teegala (vt64556n@pace.edu)
+3. Chandana Gunda (cg47233n@pace.edu)
+4. Yerson Nieto (yn94237n@pace.edu)
+5. Keerthana Potluri (kp08886n@pace.edu)
 ## "Warematic" Application Description
 ### 
 A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
