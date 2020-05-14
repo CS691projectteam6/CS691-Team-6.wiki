@@ -20,7 +20,7 @@
 4. Yerson Nieto (yn94237n)
 5. Keerthana Potluri (kp08886n)
 ## Application Description
-# A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
+### A warehouse management system involves controlling and organizing the warehouse operations such as inventory management, pickup and delivery of stock and auditing. Our web application,” Warematic” aims at optimizing these processes by providing both the users and management an easy-to-use and manage application to ensure maximum efficiency.
 
 ## Project Idea Proposal
 [Project Idea](https://drive.google.com/file/d/1EyYAMhuCyvckpW3w5mJLUZmS7kxjOTCU/view?usp=sharing)
