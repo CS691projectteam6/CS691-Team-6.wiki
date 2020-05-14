@@ -34,8 +34,11 @@ A warehouse management system involves controlling and organizing the warehouse 
 * Clerk able to: view notifications, process orders, view assigned pickup and delivery orders
 * Manager able to: assign orders to clerk, process orders, view and generate reports for audit.
 
-## Project Idea Proposal
+## Project Documents
 [Project Idea](https://drive.google.com/file/d/1EyYAMhuCyvckpW3w5mJLUZmS7kxjOTCU/view?usp=sharing)
+[Product Timeline](https://drive.google.com/file/d/1QGYUuv8yjSQyqNNuxyHsdppZJsw-JWX_/view?usp=sharing)
+[Product Backlog](https://drive.google.com/file/d/1npEUTCySQx70Dr-KaNB3IWEnSS_tLcl2/view?usp=sharing)
+[Test Cases](https://drive.google.com/open?id=1_4Pq4GjVpCtqegrSvz0Y5Yj5fMfOTW_o)
 # Presentations
 [Sprint 1 Presentation](https://drive.google.com/file/d/1MRYwWXskXHjAp7X9uCOdiJlb9w3p_wTQ/view?usp=sharing)
 
@@ -44,13 +47,8 @@ A warehouse management system involves controlling and organizing the warehouse 
 [Sprint 4 Presentation](https://drive.google.com/open?id=1ee3DoLPUtYSCPKwOAb_eF6CeG-gnBJdz)
 # Project Video Demo
 [Product Demonstration Video](https://drive.google.com/open?id=1y_pS1IDeqyYG-NHJyKxeM2K5Hbr_uG-R)
-# Product Timeline
-[Product Timeline](https://drive.google.com/file/d/1QGYUuv8yjSQyqNNuxyHsdppZJsw-JWX_/view?usp=sharing)
-# Product Backlog
-[Product Backlog](https://drive.google.com/file/d/1npEUTCySQx70Dr-KaNB3IWEnSS_tLcl2/view?usp=sharing)
 # Acceptance Criteria
 [User stories Acceptance Criteria](https://drive.google.com/file/d/1J-jHr-vGrs3F5g0UxBBoDW76kRQy6xfY/view?usp=sharing)
-# Test Cases
 [Test Cases](https://drive.google.com/open?id=1_4Pq4GjVpCtqegrSvz0Y5Yj5fMfOTW_o)
 # Technical Research Paper
 [Technical Research Paper](https://drive.google.com/open?id=1yBRGwRyYogxa0wFq7-IJpWSZ-8-NRZ1C)
