@@ -37,4 +37,4 @@
 # Test Cases
 [Test Cases](https://drive.google.com/open?id=1_4Pq4GjVpCtqegrSvz0Y5Yj5fMfOTW_o)
 # Technical Research Paper
-[Technical Research Paper](https://drive.google.com/open?id=1JRvKAITbYw5VNmehLFjclNEkdw64PzDh)
+[Technical Research Paper](https://drive.google.com/open?id=1yBRGwRyYogxa0wFq7-IJpWSZ-8-NRZ1C)
