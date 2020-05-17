@@ -48,7 +48,7 @@ A warehouse management system involves controlling and organizing the warehouse 
 [Sprint 4 Presentation](https://drive.google.com/open?id=1ee3DoLPUtYSCPKwOAb_eF6CeG-gnBJdz)
 # Project Video Demo
 [Product Demonstration Video](https://drive.google.com/open?id=1y_pS1IDeqyYG-NHJyKxeM2K5Hbr_uG-R)
-# Project Presentation Video
+# Project Presentations Videos
 [Sprint 2 Presentation Video](https://drive.google.com/open?id=1v5balCltF4KqGManIgaTZZEXuz7JZDG_)
 
 [Sprint 4 Final MVP Presentation Video](https://drive.google.com/open?id=1jiHeQSdotMtpv4o9vfCMk1QT4c4zJEZ_)
