@@ -39,7 +39,7 @@ A warehouse management system involves controlling and organizing the warehouse 
 
 [Product Backlog](https://drive.google.com/open?id=1DEhdBNIWVCSoRa_m_ZvcxYqpr4R5GbaS)
 
-[Test Cases](https://drive.google.com/open?id=1_4Pq4GjVpCtqegrSvz0Y5Yj5fMfOTW_o)
+[Test Cases](https://drive.google.com/file/d/14a7zoCGgt4t7l0sLFzm_v9mZEk_JfLHm/view?usp=sharing)
 # Presentations
 [Sprint 1 Presentation](https://drive.google.com/file/d/1MRYwWXskXHjAp7X9uCOdiJlb9w3p_wTQ/view?usp=sharing)
 
