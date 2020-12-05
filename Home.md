@@ -78,4 +78,4 @@ A warehouse management system involves controlling and organizing the warehouse 
 
 [Retrospective 5](https://drive.google.com/file/d/17yoRf5tbrW0RhD5uW7PWOAOs2G63uNu7/view?usp=sharing)
 
-[Retrospective 8]([Retrospective 5](https://drive.google.com/file/d/17yoRf5tbrW0RhD5uW7PWOAOs2G63uNu7/view?usp=sharing)
+[Retrospective 8]([Retrospective 5](https://drive.google.com/file/d/17yoRf5tbrW0RhD5uW7PWOAOs2G63uNu7/view?usp=sharing))
