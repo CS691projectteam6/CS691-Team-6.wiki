@@ -7,6 +7,7 @@
 ## 2020
 <div>
 
+
 [Shashank]<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/IMG_6650.jpg"  width="166" height="188" /> 
 [Yerson]<img src="https://github.com/CS691projectteam6/CS691-Team-6/blob/CS691projectteam6-User-Interface/Yerson%20Picture.jpg" width="166" height="188" />
 [Varsha]<img src="https://github.com/Shashank-Jadhav-github/CS691-Team-6/blob/master/Varsha%20Sri%20Teegala.jpeg" width="166" height="188" />
@@ -38,6 +39,12 @@ A warehouse management system involves controlling and organizing the warehouse 
 [Project Idea](https://drive.google.com/file/d/1EyYAMhuCyvckpW3w5mJLUZmS7kxjOTCU/view?usp=sharing)
 
 [Product Backlog](https://drive.google.com/open?id=1DEhdBNIWVCSoRa_m_ZvcxYqpr4R5GbaS)
+
+[User Manual](https://drive.google.com/file/d/13APUlyIO757QqqzgAIuq-qUoRzkUtFQb/view?usp=sharing)
+
+[Installation Manual](https://drive.google.com/file/d/1L278pbooO4OYbR8WvrVBjk_rNbSOUn-B/view?usp=sharing)
+
+
 
 [Test Cases](https://drive.google.com/file/d/14a7zoCGgt4t7l0sLFzm_v9mZEk_JfLHm/view?usp=sharing)
 # Presentations
